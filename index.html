@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christmas Wish Wall</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎄 Christmas Wish Wall</h1>
+        <p>寫下你的聖誕祝福，讓我們一起分享這份溫暖！</p>
+    </header>
+
+    <main>
+
+        <section class="card-form">
+
+            <h2>🎁 製作你的聖誕小卡</h2>
+
+            <form id="wishForm">
+
+               
+                <label for="username">建立暱稱</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="請輸入你的名字"
+                    maxlength="20"
+                    required
+                >
+
+                
+                <label for="message">你的聖誕祝福</label>
+                <textarea
+                    id="message"
+                    placeholder="寫下你想對大家說的話..."
+                    maxlength="150"
+                    required
+                ></textarea>
+
+              
+                <label for="cardColor">選擇小卡顏色</label>
+
+                <select id="cardColor">
+                    <option value="#F5C6C6">粉紅色</option>
+                    <option value="#F6E7A8">奶油黃色</option>
+                    <option value="#C7DFC6">薄荷綠色</option>
+                    <option value="#C8D9F0">天空藍色</option>
+                    <option value="#DCCCEB">薰衣草紫色</option>
+                </select>
+
+                <button type="submit">
+                    🎄 發布我的聖誕祝福
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ Christmas Wish Wall</p>
+    </footer>
+
+    <!-- 載入 Supabase 套件 -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- 載入 Supabase 連線設定 -->
+<script src="supabase.js"></script>
+
+<!-- 載入原本的 JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
