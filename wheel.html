@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Food Roulette</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="wheel-page">
+
+    <header class="wheel-header">
+        <h1> 選到什麼吃什麼，必須吃完</h1>
+        <p>按下開始後，命運掌控在我手裡</p>
+    </header>
+
+    <main class="wheel-container">
+
+        <div class="wheel-pointer">▼</div>
+
+        <div class="wheel-box">
+            <canvas id="foodWheel" width="500" height="500"></canvas>
+        </div>
+
+        <button id="spinButton" class="spin-button">
+            開始
+        </button>
+
+        <div id="result" class="wheel-result">
+            等待揭曉你的聖誕學餐
+        </div>
+
+        <button id="backButton" class="back-button">
+            ← 返回首頁
+        </button>
+
+    </main>
+
+    <footer>
+        <strong><p>想不到吧，聖誕節還要吃學餐</p></strong>
+    </footer>
+
+    <script src="wheel.js"></script>
+
+</body>
+</html>

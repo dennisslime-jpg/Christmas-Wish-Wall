@@ -45,7 +45,8 @@ label {
     display: block;
     margin-top: 18px;
     margin-bottom: 8px;
-    font-weight: bold;
+    font-weight: 700;
+    color: #254C3B;
 }
 
 input,
@@ -208,4 +209,364 @@ body {
     100% {
         transform: translateY(105vh) rotate(360deg);
     }
+}
+
+body:has(.home-header) {
+    background-color: #173D30;
+    color: #F5EBD7;
+}
+
+.home-header {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #173D30, #285943);
+    color: #F5EBD7;
+}
+
+.home-header h1 {
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.home-header p {
+    color: #E4D5B5;
+}
+
+.feature-section {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.feature-section h2 {
+    color: #E8C77A;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.feature-section > p {
+    color: #E5DDCC;
+    margin-bottom: 25px;
+}
+
+.feature-card {
+    background-color: #F7F0E2;
+    color: #294B39;
+    padding: 35px 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25);
+}
+
+.feature-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    font-size: 23px;
+}
+
+.feature-card p {
+    color: #68776B;
+    line-height: 1.8;
+}
+
+.feature-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 13px 30px;
+    background-color: #285943;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: background-color 0.3s;
+}
+
+.feature-button:hover {
+    background-color: #B58B43;
+}
+
+.card-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.card-form h3 {
+    color: #294B39;
+}
+
+.wall-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: #285943;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.wall-link:hover {
+    color: #B58B43;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #E5DDCC;
+}
+
+@media (max-width: 600px) {
+    .home-header h1 {
+        font-size: 30px;
+    }
+
+    .feature-section h2 {
+        font-size: 23px;
+    }
+}
+
+.wheel-page {
+    background-color: #173D30;
+    color: #F5EBD7;
+    text-align: center;
+}
+
+.wheel-header {
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #173D30, #285943);
+}
+
+.wheel-header h1 {
+    color: #E8C77A;
+    font-size: 34px;
+}
+
+.wheel-header p {
+    color: #E5DDCC;
+}
+
+.wheel-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 35px 15px;
+}
+.feature-icon {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+.wheel-box {
+    position: relative;
+    width: min(500px, 90vw);
+    aspect-ratio: 1 / 1;
+    border: 8px solid #D5AD60;
+    border-radius: 50%;
+    background-color: #F7F0E2;
+    box-shadow: 0 0 30px rgba(232, 199, 122, 0.3);
+}
+
+#foodWheel {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 50%;
+    transform: rotate(0deg);
+}
+
+.wheel-pointer {
+    position: relative;
+    z-index: 2;
+    color: #D94A3A;
+    font-size: 45px;
+    line-height: 1;
+    margin-bottom: -15px;
+}
+
+.spin-button {
+    margin-top: 35px;
+    padding: 16px 45px;
+    background-color: #C69B4F;
+    color: white;
+    border: none;
+    border-radius: 35px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.spin-button:hover {
+    background-color: #A87A32;
+    transform: scale(1.05);
+}
+
+.spin-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.wheel-result {
+    margin-top: 25px;
+    padding: 20px;
+    max-width: 500px;
+    width: 90%;
+    background-color: #F7F0E2;
+    color: #285943;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+.back-button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: transparent;
+    color: #E8C77A;
+    border: 1px solid #E8C77A;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.back-button:hover {
+    background-color: #285943;
+}
+
+@media (max-width: 600px) {
+    .wheel-header h1 {
+        font-size: 25px;
+    }
+
+    .spin-button {
+        font-size: 17px;
+    }
+}
+
+.gift-page {
+    background-color: #173D30;
+    color: #F5EBD7;
+    text-align: center;
+}
+
+.gift-header {
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #173D30, #285943);
+}
+
+.gift-header h1 {
+    color: #E8C77A;
+    font-size: 34px;
+}
+
+.gift-header p {
+    color: #E5DDCC;
+}
+
+.gift-container {
+    padding: 50px 20px;
+}
+
+.gift-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.gift-box {
+    width: 180px;
+    height: 180px;
+    padding: 5px;
+    border: none;
+    border-radius: 15px;
+    background: transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gift-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.gift-box:hover img {
+    transform: translateY(-10px) scale(1.08);
+}
+
+.gift-box:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+
+.gift-result {
+    max-width: 550px;
+    margin: 45px auto 20px;
+    padding: 25px;
+    background-color: #F7F0E2;
+    color: #285943;
+    border-radius: 18px;
+    line-height: 1.8;
+}
+
+.gift-result h2 {
+    color: #A87A32;
+}
+
+.gift-reset {
+    padding: 12px 30px;
+    margin: 15px;
+    background-color: #C69B4F;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.gift-reset:hover {
+    background-color: #A87A32;
+}
+
+@media (max-width: 600px) {
+    .gift-header h1 {
+        font-size: 25px;
+    }
+
+    .gift-box {
+        width: 95px;
+        height: 95px;
+        font-size: 50px;
+    }
+}
+
+.gift-reward-image {
+    width: min(280px, 80%);
+    height: 230px;
+    object-fit: contain;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+.gift-box:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.gift-box.opened {
+    opacity: 1;
+    transform: scale(1.08);
 }

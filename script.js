@@ -13,7 +13,7 @@ if (wishForm) {
         const cardColor = document.getElementById("cardColor").value;
 
         if (username === "" || message === "") {
-            alert("請填寫名字和聖誕祝福！");
+            alert("請填寫名字和你的願望！");
             return;
         }
 
@@ -33,7 +33,7 @@ if (wishForm) {
             return;
         }
 
-        alert("聖誕祝福發布成功！");
+        alert("許願成功！");
         window.location.href = "wall.html";
 
     });
@@ -59,7 +59,7 @@ if (wishList) {
             .order("created_at", { ascending: false });
 
         if (wishError) {
-            console.error("讀取祝福失敗：", wishError.message);
+            console.error("讀取願望失敗：", wishError.message);
             return;
         }
 
@@ -75,7 +75,7 @@ if (wishList) {
         wishList.innerHTML = "";
 
         if (wishes.length === 0) {
-            wishList.textContent = "目前還沒有聖誕祝福！";
+            wishList.textContent = "目前還沒有願望！";
             return;
         }
 

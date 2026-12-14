@@ -6,78 +6,126 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Christmas Wish Wall</title>
+    <title>Christmas Wonderland</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>🎄 Christmas Wish Wall</h1>
-        <p>寫下你的聖誕祝福，讓我們一起分享這份溫暖！</p>
+    <header class="home-header">
+        <h1>歡慶聖誕節</h1>
+        <p>Welcome to Our Christmas Festival</p>
+        <p>一起享受充滿驚喜與祝福的聖誕節</p>
     </header>
 
     <main>
 
-        <section class="card-form">
+       
+        <section class="feature-section">
 
-            <h2>🎁 製作你的聖誕小卡</h2>
+            <h2>聖誕節吃什麼?</h2>
 
-            <form id="wishForm">
+            <p>你也有選擇障礙嗎?來看看這個</p>
 
-               
-                <label for="username">建立暱稱</label>
-                <input
-                    type="text"
-                    id="username"
-                    placeholder="請輸入你的名字"
-                    maxlength="20"
-                    required
-                >
+            <div class="feature-card">
+                <div class="feature-icon"><img src="images/wheel.jpg" alt="聖誕美食轉盤" class="feature-icon"></div>
 
-                
-                <label for="message">你的聖誕祝福</label>
-                <textarea
-                    id="message"
-                    placeholder="寫下你想對大家說的話..."
-                    maxlength="150"
-                    required
-                ></textarea>
+                <h3>???</h3>
 
-              
-                <label for="cardColor">選擇小卡顏色</label>
 
-                <select id="cardColor">
-                    <option value="#F5C6C6">粉紅色</option>
-                    <option value="#F6E7A8">奶油黃色</option>
-                    <option value="#C7DFC6">薄荷綠色</option>
-                    <option value="#C8D9F0">天空藍色</option>
-                    <option value="#DCCCEB">薰衣草紫色</option>
-                </select>
+                <a href="wheel.html" class="feature-button">
+                    開始轉盤遊戲
+                </a>
+            </div>
 
-                <button type="submit">
-                    🎄 發布我的聖誕祝福
-                </button>
+        </section>
 
-            </form>
+
+        <section class="feature-section">
+
+            <h2>快看!這裡有禮物ㄝ</h2>
+
+            <p>選擇你喜歡的顏色</p>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎁</div>
+
+                <h3>Christmas Gift Surprise</h3>
+
+                <p>選擇一個禮物盒，看看它帶給你什麼祝福。</p>
+
+                <a href="gift.html" class="feature-button">
+                    開啟我的禮物
+                </a>
+            </div>
+
+        </section>
+
+
+        
+        <section class="feature-section">
+
+            <h2>💌 寫下你的心願</h2>
+
+            <p>2027一定會實現！</p>
+
+            <div class="card-form">
+
+                <h3>製作你的小卡片</h3>
+
+                <form id="wishForm">
+
+                    <label for="username">建立暱稱</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="請輸入你的名字"
+                        maxlength="20"
+                        required
+                    >
+
+                    <label for="message">你的心願</label>
+
+                    <textarea
+                        id="message"
+                        placeholder="寫下你的願望..."
+                        maxlength="150"
+                        required
+                    ></textarea>
+
+                    <label for="cardColor">選擇小卡顏色</label>
+
+                    <select id="cardColor">
+                        <option value="#F5C6C6">粉紅色</option>
+                        <option value="#F6E7A8">奶油黃色</option>
+                        <option value="#C7DFC6">薄荷綠色</option>
+                        <option value="#C8D9F0">天空藍色</option>
+                        <option value="#DCCCEB">薰衣草紫色</option>
+                    </select>
+
+                    <button type="submit">
+                        許下你的願望
+                    </button>
+
+                </form>
+
+                <a href="wall.html" class="wall-link">
+                    查看大家的願望 →
+                </a>
+
+            </div>
 
         </section>
 
     </main>
 
-    <footer>
-        <p>Made with ❤️ Christmas Wish Wall</p>
-    </footer>
+  
 
-    <!-- 載入 Supabase 套件 -->
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
-<!-- 載入 Supabase 連線設定 -->
-<script src="supabase.js"></script>
-
-<!-- 載入原本的 JavaScript -->
-<script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
